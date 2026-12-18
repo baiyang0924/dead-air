@@ -1,12 +1,12 @@
 # 失频地带 DEAD AIR　·　中侨校区
 
-**[免费下载 Windows 版](https://github.com/baiyang0924/dead-air/releases/download/v2.1.1/Dead-Air-2.1.1-Windows.zip)**　｜　[4K 剧情实机预告](https://github.com/baiyang0924/dead-air/releases/download/v2.1.1/Dead-Air-Trailer-4K.mp4)　｜　[全部文件与校验值](https://github.com/baiyang0924/dead-air/releases/tag/v2.1.1)
+**[免费下载 Windows 版](https://github.com/baiyang0924/dead-air/releases/download/v2.1.1/Dead-Air-2.1.1-Windows.zip)**　｜　[在线观看 · 26 MB](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/trailer.mp4)　｜　[下载 4K 预告](https://github.com/baiyang0924/dead-air/releases/download/v2.1.1/Dead-Air-Trailer-4K.mp4)　｜　[全部文件与校验值](https://github.com/baiyang0924/dead-air/releases/tag/v2.1.1)
 
 制作 [baiyang0924](https://github.com/baiyang0924)　·　Windows x64　·　简体中文　·　单人和局域网联机
 
 > **下载和游玩均免费，请勿购买。** 无需付费激活、购买账号或付费入群。如已付费，请及时联系卖家或交易平台退款。[免费声明](FREE.txt)
 
-[![失频地带 · 点击下载 72 秒 4K 预告片](media/cover.jpg)](https://github.com/baiyang0924/dead-air/releases/download/v2.1.1/Dead-Air-Trailer-4K.mp4)
+[![失频地带 · 点击观看 72 秒剧情实机预告片](media/cover.jpg)](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/trailer.mp4)
 
 > “北辰，我这边只剩你一个信号了。”
 >
@@ -25,12 +25,20 @@
 
 需要支持 DirectX 12 和 Shader Model 6 的显卡。详见[快速开始和按键说明](GUIDE.txt)。
 
+![主菜单 · 钟楼前的队员与免费游玩标识](media/menu.jpg)
+
 ## 玩法
 
 - 征服、突破、团队死斗。对局最多 64 席，含房主的真人最多 32 人，其余席位可由 AI 补齐。
 - 四种兵种，可以检视装备、驾驶地面载具和直升机。建筑受损与局部坍塌只对本局生效。
 - 可选十种固定天气、随机天气和晴雨循环。按 V 预览六处校园视角，单人玩家或房主可在局内按 F1 更改天气。
 - 迎新旗帜和彩带常驻。阵雨结束后还能看到倒映校园的积水。
+
+| 迎新大道 · 阵雨 | 柳岸 · 晚霞 |
+|:--:|:--:|
+| ![阵雨天气预览](media/rain.jpg) | ![晚霞天气预览](media/sunset.jpg) |
+| **初雪 · 步兵视角** | **夕照 · 直升机视角** |
+| ![实机初雪](media/snow.jpg) | ![实机飞行](media/flight.jpg) |
 
 ## 作品说明
 
