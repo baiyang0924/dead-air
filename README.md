@@ -1,6 +1,6 @@
 # 失频地带 DEAD AIR　·　中侨校区
 
-**[免费下载 Windows 版](https://github.com/baiyang0924/dead-air/releases/download/v2.1.1/Dead-Air-2.1.1-Windows.zip)**　｜　[在线观看 · 26 MB](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/trailer.mp4)　｜　[下载 4K 预告](https://github.com/baiyang0924/dead-air/releases/download/v2.1.1/Dead-Air-Trailer-4K.mp4)　｜　[全部文件与校验值](https://github.com/baiyang0924/dead-air/releases/tag/v2.1.1)
+**[免费下载 Windows 版](https://github.com/baiyang0924/dead-air/releases/download/v2.1.1/Dead-Air-2.1.1-Windows.zip)**　｜　[在线预告](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/trailer.mp4)　｜　[备用下载 · 26 MB](https://github.com/baiyang0924/dead-air/releases/download/v2.1.1/Dead-Air-Preview-720p.mp4)　｜　[下载 4K 预告](https://github.com/baiyang0924/dead-air/releases/download/v2.1.1/Dead-Air-Trailer-4K.mp4)　｜　[全部文件与校验值](https://github.com/baiyang0924/dead-air/releases/tag/v2.1.1)
 
 制作 [baiyang0924](https://github.com/baiyang0924)　·　Windows x64　·　简体中文　·　单人和局域网联机
 
