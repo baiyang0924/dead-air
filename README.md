@@ -1,10 +1,85 @@
 # 失频地带 DEAD AIR　·　中侨校区
 
-**[免费下载 Windows 版](https://github.com/baiyang0924/dead-air/releases/download/v2.4.0/Dead-Air-2.4.0-Windows.zip)**　｜　[播放《回寝》· 60 秒](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/home.mp4)　｜　[播放《余响》· 48 秒](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/echo.mp4)　｜　[快速开始](GUIDE.txt)　｜　[全部文件与校验值](https://github.com/baiyang0924/dead-air/releases/tag/v2.4.0)
+**[免费下载 Windows 版](https://github.com/baiyang0924/dead-air/releases/download/v2.5.0/Dead-Air-2.5.0-Windows.zip)**　｜　[看《白昼》· 86 秒](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/bell.mp4)　｜　[看《试音》· 50 秒](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/monitor.mp4)　｜　[三机位回放 · 36 秒](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/replay.mp4)　｜　[按键与联机](GUIDE.txt)　｜　[全部文件](https://github.com/baiyang0924/dead-air/releases/tag/v2.5.0)
 
-游戏制作 [baiyang0924](https://github.com/baiyang0924)　·　2.4.0　·　Windows x64　·　简体中文　·　单人和局域网联机
+游戏制作 [baiyang0924](https://github.com/baiyang0924)　·　2.5.0　·　Windows x64　·　简体中文　·　单人和局域网
 
-> **免费下载，免费游玩，请勿购买或转售。** 无需付费激活、购买账号或付费入群。如已付费，请及时联系卖家或交易平台退款。[免费声明](FREE.txt)
+> **免费下载，免费游玩。请勿购买或转售。** 无需付费激活、购买账号或付费入群。如已付费，请联系卖家或交易平台退款。[免费声明](FREE.txt)
+
+## 《白昼》　钟停了。你录下来了吗？
+
+[![《白昼》预览。钟面翻落，塔身与连楼相继倒塌](media/bell.jpg)](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/bell.mp4)
+
+[《白昼》4K 30 帧](https://github.com/baiyang0924/dead-air/releases/download/v2.5.0/Dead-Air-2.5.0-Bell-4K.mp4)　｜　[720p 预览](https://github.com/baiyang0924/dead-air/releases/download/v2.5.0/Dead-Air-2.5.0-Bell-720p.mp4)
+
+北辰答应替她录下每天早晨的钟声。第一场对局从钟面拍到地面，第二场跟着一枚虚构的「白昼」装置，看楼群逐片倒下。片尾有一段录音。画面含强光，建议先调低音量。
+
+**在首页按 F7，或双击“破坏演示.cmd”。** 两章演示直接在游戏里运行。演示中按 **1 / 2** 从对应章节重播，**Tab** 在自动剪辑和三个机位之间切换，**空格** 暂停，**H** 隐藏提示，**Esc** 退出。暂停时也能切机位。
+
+| 钟楼与连楼 | 烟尘散去后 |
+|:--:|:--:|
+| ![钟面和塔身开始分离](media/strike.jpg) | ![连楼倒塌后留下的碎块](media/rubble.jpg) |
+| **游戏内楼群连锁倒塌** | **远景中的火光和云团** |
+| ![窗框和外墙散开](media/hall.jpg) | ![雨后天空中的烟柱与云团](media/skyfall.jpg) |
+
+| 在对局中 | 默认操作 |
+| --- | --- |
+| 空中支援 | 步行按 **5**。显示“建筑集中”时单击左键确认。飞机分 14 批投下 56 枚弹体，命中标记楼体后逐段倒塌。钟楼和相连的图文信息楼会先后倒下。空地保留长线投放，AI 呼叫的支援仍为局部破坏。 |
+| 白昼 | 单人玩家或局域网房主步行按 **6**。等终端就绪，按住左键约 **1.45 秒**。提前松手取消，每局限一次。演出位置固定，其他玩家和 AI 不能启动。 |
+| 观看 | 白昼期间步行按住 **V** 跟看，松开回到自己的视角。47 组校内建筑从中心向外倒塌，保留原道路、桥梁、迎新布置与场外背景。对局继续，新局还原。 |
+
+## 三机位回放　同一秒，三个角度
+
+[![《三机位回放》实机预览。左边看全景，右侧同时看到两栋楼正在解体](media/replay.jpg)](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/replay.mp4)
+
+[三机位 4K 60 帧](https://github.com/baiyang0924/dead-air/releases/download/v2.5.0/Dead-Air-2.5.0-Replay-4K.mp4)　｜　[720p 预览](https://github.com/baiyang0924/dead-air/releases/download/v2.5.0/Dead-Air-2.5.0-Replay-720p.mp4)
+
+**0 秒看钟楼，14 秒看白昼。** 每一章把三次相同预设操作的录制按游戏帧对齐。左侧是主画面，右侧是另外两个角度。全程原速，只保留主机位的游戏原声。
+
+## 《试音》　连这个，也听得见？
+
+[![《试音》预览。智慧宿舍内，耳机刚刚接通](media/monitor.jpg)](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/monitor.mp4)
+
+[《试音》4K 60 帧](https://github.com/baiyang0924/dead-air/releases/download/v2.5.0/Dead-Air-2.5.0-Monitor-4K.mp4)　｜　[720p 预览](https://github.com/baiyang0924/dead-air/releases/download/v2.5.0/Dead-Air-2.5.0-Monitor-720p.mp4)
+
+这一次，镜头贴近护目镜、手套和枪身。**第 16 秒**切到第一人称，能看到松开移动键和开镜后的画面。听听最后一段键盘声。
+
+| 队员近景 | 装备近景 |
+|:--:|:--:|
+| ![护目镜、耳机和面罩](media/visor.jpg) | ![步枪、握持手套与瞄具](media/optic.jpg) |
+| **智慧宿舍里的书架** | **书桌上的键盘** |
+| ![书脊和柜体](media/shelf.jpg) | ![键帽与桌垫](media/keycaps.jpg) |
+
+**首页按 F6** 可直接进入智慧宿舍。三段影片均由本版游戏客户端录制。《白昼》和《试音》含预设操作与 AI 合成配音。《白昼》部分镜头使用慢放。角色、对局与剧情均为虚构，非校方作品。
+
+**局域网请全员使用 2.5.0。** 请把 Windows 包完整解压到新目录，避免混用旧文件。[下载校验值](https://github.com/baiyang0924/dead-air/releases/download/v2.5.0/SHA256SUMS.txt)
+
+## 第一次游玩
+
+1. 下载上方的 **Dead-Air-2.5.0-Windows.zip**，完整解压。GitHub 自动生成的“Source code”只包含本页的公开资料。
+2. 打开 Windows 文件夹，双击 **失频地带.cmd** 或 **启动游戏.cmd**。第一次启动请等待材质加载。
+3. 选“单人对局”，根据提示选择模式、天气和装备后部署。想先看看校园，可双击 **校园漫游.cmd**。
+4. 和朋友在同一局域网时，一人选“创建局域网房间”，其他人选“加入局域网房间”。按 F5 刷新列表，或输入房主显示的地址。
+
+需要支持 DirectX 12 和 Shader Model 6 的显卡。详见[快速开始和按键说明](GUIDE.txt)。
+
+![2.5.0 主菜单 · 智慧宿舍与破坏演示](media/whiteout-menu.jpg)
+
+## 玩法
+
+- 征服、突破、团队死斗。对局最多 64 席，含房主的真人最多 32 人，其余席位可由 AI 补齐。
+- 四种兵种，可以检视装备、驾驶地面载具、直升机和歼击机。建筑受损与局部坍塌只对本局生效。
+- 可选十种固定天气、随机天气和晴雨循环。在单人或建房规则页按 V 预览六处校园视角，单人玩家或房主可在局内按 F1 更改天气。
+- 迎新旗帜和彩带常驻。阵雨结束后还能看到倒映校园的积水。
+
+| 迎新大道 · 阵雨 | 柳岸 · 晚霞 |
+|:--:|:--:|
+| ![阵雨天气预览](media/rain.jpg) | ![晚霞天气预览](media/sunset.jpg) |
+| **初雪 · 步兵视角** | **夕照 · 直升机视角** |
+| ![实机初雪](media/snow.jpg) | ![实机飞行](media/flight.jpg) |
+
+<details>
+<summary>历史短片和更新记录（2.1.1 至 2.4.0）</summary>
 
 ## 2.4.0　智慧宿舍
 
@@ -40,13 +115,13 @@
 
 短片从游戏引擎剧情开始，**第 15 秒**切入带界面的实际操作。**[下载《余响》4K 30 帧](https://github.com/baiyang0924/dead-air/releases/download/v2.4.0/Dead-Air-2.4.0-Echo-4K.mp4)**　｜　[720p 预览](https://github.com/baiyang0924/dead-air/releases/download/v2.4.0/Dead-Air-2.4.0-Echo-720p.mp4)
 
-新版空中支援会显示“建筑集中”或“地面长线”。空中弹体依游戏场景发生碰撞，屋顶和钟楼的受损状态会影响后续效果。不同局次的演示分别使用预设操作、跟拍镜头和半速回放。
+从 2.4.0 起，空中支援显示“建筑集中”或“地面长线”。空中弹体依游戏场景发生碰撞，屋顶和钟楼的受损状态会影响后续效果。不同局次的演示分别使用预设操作、跟拍镜头和半速回放。
 
 | 标记器界面 | 钟楼实机回放 |
 |:--:|:--:|
 | ![对局界面中显示建筑集中](media/marker.jpg) | ![虚构对局中的屋顶受损效果](media/clock.jpg) |
 
-两支短片均含 AI 合成配音。片中剧情专为短片编排，游戏对局与角色均属虚构。**局域网联机时请所有人使用 2.4.0。** 建议解压到新目录，避免混用不同版本的文件。
+两支短片均含 AI 合成配音。片中剧情专为短片编排，游戏对局与角色均属虚构。
 
 ## 2.3.0　空中支援
 
@@ -111,29 +186,7 @@
 
 《失频地带》以中侨校园三维模型为场景。预告片前半段是专门制作的引擎动画，**第 28 秒**进入带界面的实机演示。演示采用预设操作和 AI 队员，含 AI 合成配音。剧情段仅供观赏。
 
-## 第一次游玩
-
-1. 下载上方的 **Dead-Air-2.4.0-Windows.zip**，完整解压。GitHub 自动生成的“Source code”只包含本页的公开资料。
-2. 打开 Windows 文件夹，双击 **失频地带.cmd** 或 **启动游戏.cmd**。第一次启动请等待材质加载。
-3. 选“单人对局”，根据提示选择模式、天气和装备后部署。想先看看校园，可双击 **校园漫游.cmd**。
-4. 和朋友在同一局域网时，一人选“创建局域网房间”，其他人选“加入局域网房间”。按 F5 刷新列表，或输入房主显示的地址。
-
-需要支持 DirectX 12 和 Shader Model 6 的显卡。详见[快速开始和按键说明](GUIDE.txt)。
-
-![2.4.0 主菜单 · 智慧宿舍入口和免费游玩标识](media/suite-menu.jpg)
-
-## 玩法
-
-- 征服、突破、团队死斗。对局最多 64 席，含房主的真人最多 32 人，其余席位可由 AI 补齐。
-- 四种兵种，可以检视装备、驾驶地面载具、直升机和歼击机。建筑受损与局部坍塌只对本局生效。
-- 可选十种固定天气、随机天气和晴雨循环。在单人或建房规则页按 V 预览六处校园视角，单人玩家或房主可在局内按 F1 更改天气。
-- 迎新旗帜和彩带常驻。阵雨结束后还能看到倒映校园的积水。
-
-| 迎新大道 · 阵雨 | 柳岸 · 晚霞 |
-|:--:|:--:|
-| ![阵雨天气预览](media/rain.jpg) | ![晚霞天气预览](media/sunset.jpg) |
-| **初雪 · 步兵视角** | **夕照 · 直升机视角** |
-| ![实机初雪](media/snow.jpg) | ![实机飞行](media/flight.jpg) |
+</details>
 
 ## 作品说明
 
