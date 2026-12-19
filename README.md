@@ -1,10 +1,52 @@
 # 失频地带 DEAD AIR　·　中侨校区
 
-**[免费下载 Windows 版](https://github.com/baiyang0924/dead-air/releases/download/v2.3.0/Dead-Air-2.3.0-Windows.zip)**　｜　[观看《抬头》· 48 秒](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/sortie.mp4)　｜　[下载 4K 60 帧短片](https://github.com/baiyang0924/dead-air/releases/download/v2.3.0/Dead-Air-2.3.0-Gameplay-4K.mp4)　｜　[快速开始](GUIDE.txt)　｜　[全部文件与校验值](https://github.com/baiyang0924/dead-air/releases/tag/v2.3.0)
+**[免费下载 Windows 版](https://github.com/baiyang0924/dead-air/releases/download/v2.4.0/Dead-Air-2.4.0-Windows.zip)**　｜　[播放《回寝》· 60 秒](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/home.mp4)　｜　[播放《余响》· 48 秒](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/echo.mp4)　｜　[快速开始](GUIDE.txt)　｜　[全部文件与校验值](https://github.com/baiyang0924/dead-air/releases/tag/v2.4.0)
 
-制作 [baiyang0924](https://github.com/baiyang0924)　·　Windows x64　·　简体中文　·　单人和局域网联机
+游戏制作 [baiyang0924](https://github.com/baiyang0924)　·　2.4.0　·　Windows x64　·　简体中文　·　单人和局域网联机
 
-> **下载和游玩均免费，请勿购买。** 无需付费激活、购买账号或付费入群。如已付费，请及时联系卖家或交易平台退款。[免费声明](FREE.txt)
+> **免费下载，免费游玩，请勿购买或转售。** 无需付费激活、购买账号或付费入群。如已付费，请及时联系卖家或交易平台退款。[免费声明](FREE.txt)
+
+## 2.4.0　智慧宿舍
+
+[![《回寝》 · 点击观看 60 秒智慧宿舍漫游](media/home.jpg)](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/home.mp4)
+
+> “妈，我到啦。你总问我，新宿舍长什么样。”
+
+一条语音，从大堂、走廊直走到靠窗的书桌。**[下载《回寝》4K 60 帧](https://github.com/baiyang0924/dead-air/releases/download/v2.4.0/Dead-Air-2.4.0-Home-4K.mp4)**　｜　[720p 预览](https://github.com/baiyang0924/dead-air/releases/download/v2.4.0/Dead-Air-2.4.0-Home-720p.mp4)
+
+**在首页点“智慧宿舍”或按 F6** 就能去看看。也可以完整解压后双击 Windows 文件夹里的 **智慧宿舍.cmd**。漫游没有对局倒计时。普通对局中也能走进楼内，门的开关状态会同步给局域网里的玩家。
+
+| 想做什么 | 默认操作 |
+| --- | --- |
+| 开关房门 | 漫游步行时按 **E**，普通对局时按 **F**。关门时先离开门框。 |
+| 回到门口 | 漫游中按 **F6**。飞行时按 **F** 返回步行。 |
+| 换天气和拍照 | 漫游中按 **T** 切换天气、**P** 拍照。按 **F10** 回到游戏首页。 |
+
+| 走廊和电子门锁 | 靠窗的书桌 |
+|:--:|:--:|
+| ![宿舍走廊和门锁](media/corridor.jpg) | ![上床下桌与置物架](media/desk.jpg) |
+| **独立卫浴** | **阳台与洗烘设备** |
+| ![室内洗漱台](media/vanity.jpg) | ![阳台的洗衣机、烘干机与冰箱](media/balcony.jpg) |
+
+这次只更新游戏中与 44 号楼同型的 41、43、44、45、46 号楼。四人间参考室内实拍重新建模。楼层分配、门数、尺寸、楼梯和公共区域按游戏需要补全，画面不含实拍视频或真实寝室号。原校园的楼位、迎新旗和彩带保留。
+
+## 游戏短片《余响》
+
+[![《余响》 · 点击观看 48 秒剧情与实机短片](media/echo.jpg)](https://raw.githubusercontent.com/baiyang0924/dead-air/main/media/echo.mp4)
+
+> “要是又断了呢？”
+>
+> “老规矩。敲两下。”
+
+短片从游戏引擎剧情开始，**第 15 秒**切入带界面的实际操作。**[下载《余响》4K 30 帧](https://github.com/baiyang0924/dead-air/releases/download/v2.4.0/Dead-Air-2.4.0-Echo-4K.mp4)**　｜　[720p 预览](https://github.com/baiyang0924/dead-air/releases/download/v2.4.0/Dead-Air-2.4.0-Echo-720p.mp4)
+
+新版空中支援会显示“建筑集中”或“地面长线”。空中弹体依游戏场景发生碰撞，屋顶和钟楼的受损状态会影响后续效果。不同局次的演示分别使用预设操作、跟拍镜头和半速回放。
+
+| 标记器界面 | 钟楼实机回放 |
+|:--:|:--:|
+| ![对局界面中显示建筑集中](media/marker.jpg) | ![虚构对局中的屋顶受损效果](media/clock.jpg) |
+
+两支短片均含 AI 合成配音。片中剧情专为短片编排，游戏对局与角色均属虚构。**局域网联机时请所有人使用 2.4.0。** 建议解压到新目录，避免混用不同版本的文件。
 
 ## 2.3.0　空中支援
 
@@ -14,7 +56,7 @@
 >
 > “抬头。”
 
-本次短片用游戏引擎的跟拍镜头和带界面的实机操作剪成。车队、空中交锋和投弹都由对局模拟产生。含预设操作、AI 队员和 AI 合成配音。**[4K 60 帧](https://github.com/baiyang0924/dead-air/releases/download/v2.3.0/Dead-Air-2.3.0-Gameplay-4K.mp4)**　｜　[小体积预览](https://github.com/baiyang0924/dead-air/releases/download/v2.3.0/Dead-Air-2.3.0-Preview-720p.mp4)
+《抬头》用游戏引擎的跟拍镜头和带界面的实机操作剪成。车队、空中交锋和投弹都由对局模拟产生。含预设操作、AI 队员和 AI 合成配音。**[4K 60 帧](https://github.com/baiyang0924/dead-air/releases/download/v2.3.0/Dead-Air-2.3.0-Gameplay-4K.mp4)**　｜　[小体积预览](https://github.com/baiyang0924/dead-air/releases/download/v2.3.0/Dead-Air-2.3.0-Preview-720p.mp4)
 
 想先体验满编混战，可以在主菜单按三次回车。默认是 **32 对 32 征服**，你和 63 名电脑队员同场。想直接开飞机，请在第三次回车前先选驾驶席。
 
@@ -36,8 +78,6 @@
 每方常设 10 辆载具，包括坦克、步战车、轮式运输车、通用直升机、武装直升机、侦察直升机和歼击机。单机玩家或房主可按 **F1** 就近调入额外载具，全场另有 12 个可复用的车位。请在周围有足够空地时使用。轰炸机由系统驾驶，每轮沿航线投放 14 对共 28 枚弹体，落点会受建筑和车辆影响。个人冷却 85 秒，同队两次呼叫至少间隔 22 秒。32 席及以上开启 AI 补位时，电脑队员也能呼叫空中支援。
 
 地面驾驶员会在弯前减速，遇到占道的车重新找路，遇到会车时尝试让行。飞行员会错开高度，避开屋顶和落下的残骸，缺弹时尝试回基地补给。多车挤在窄路上仍可能造成短时拥堵或相撞。
-
-**局域网联机请全员使用 2.3.0。** 新版请完整解压到独立目录，避免混用不同版本的文件。
 
 ## 2.2.0　全校区九点征服与载具更新
 
@@ -73,14 +113,14 @@
 
 ## 第一次游玩
 
-1. 下载上方的 **Dead-Air-2.3.0-Windows.zip**，完整解压。GitHub 自动生成的“Source code”只包含本页的公开资料。
+1. 下载上方的 **Dead-Air-2.4.0-Windows.zip**，完整解压。GitHub 自动生成的“Source code”只包含本页的公开资料。
 2. 打开 Windows 文件夹，双击 **失频地带.cmd** 或 **启动游戏.cmd**。第一次启动请等待材质加载。
 3. 选“单人对局”，根据提示选择模式、天气和装备后部署。想先看看校园，可双击 **校园漫游.cmd**。
 4. 和朋友在同一局域网时，一人选“创建局域网房间”，其他人选“加入局域网房间”。按 F5 刷新列表，或输入房主显示的地址。
 
 需要支持 DirectX 12 和 Shader Model 6 的显卡。详见[快速开始和按键说明](GUIDE.txt)。
 
-![主菜单 · 钟楼前的队员与免费游玩标识](media/menu.jpg)
+![2.4.0 主菜单 · 智慧宿舍入口和免费游玩标识](media/suite-menu.jpg)
 
 ## 玩法
 
